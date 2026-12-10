@@ -1,0 +1,35 @@
+[project]
+site_name = "interop-predict"
+site_description = "Predicting interoperability across bioinformatics databases and workflows"
+docs_dir = "docs"
+copyright = "Copyright interop-predict contributors."
+site_url = "https://schema-interop.github.io/interop-predict/"
+repo_url = "https://github.com/schema-interop/interop-predict"
+repo_name = "interop-predict"
+
+[project.theme]
+features = [
+  # Group top-level pages as sections in the left navigation.
+  "navigation.sections",
+  # Add a back-to-top button on long documentation pages.
+  "navigation.top",
+  # Link each page to its source and editing view in the repository.
+  "content.action.edit",
+  "content.action.view",
+]
+
+[project.markdown_extensions]
+# Render note, warning, tip, and similar callout blocks.
+admonition = {}
+# Add stable links to each generated heading.
+toc.permalink = true
+# Support collapsible admonitions with ??? syntax.
+"pymdownx.details" = {}
+# Improve fenced code blocks, especially inside admonitions.
+"pymdownx.superfences" = {}
+
+# Generate the technical reference from public NumPy-style Python docstrings.
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"]
+options.docstring_style = "numpy"
+options.show_source = true

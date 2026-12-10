@@ -1,0 +1,20 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite it using the metadata in this file."
+title: "interop-predict"
+type: software
+version: "0.1.0"
+abstract: "A tool for assessing whether described bioinformatics components can connect in a planned scenario. Predictions describe the support available in the metadata and the uncertainty that remains."
+repository-code: "https://github.com/schema-interop/interop-predict"
+url: "https://schema-interop.github.io/interop-predict/"
+authors:
+  - family-names: "Steeghs-Turchina"
+    given-names: "Mariia"
+    affiliation: "Leiden University Medical Center"
+    orcid: "https://orcid.org/0000-0002-0852-4752"
+keywords:
+  - "interoperability"
+  - "metadata"
+  - "compatibility prediction"
+  - "bio.tools"
+  - "bioinformatics"
+  - "Workflows"
